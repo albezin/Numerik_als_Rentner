@@ -6,7 +6,7 @@ def f(x):
     return pow(1+10*pow(x,2),-1)
 
 def newton(x, x_stutz,koeffs):
-    n = len(x_stutz)
+    n = x_stutz.size
     poly = 0
     for k in range(n):
         K = 1

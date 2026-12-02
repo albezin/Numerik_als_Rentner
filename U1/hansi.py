@@ -4,7 +4,7 @@ import numpy as np
 def dividierte_differenzen(x_stuetz, y_stuetz):
     x = np.array(x_stuetz, dtype=np.float64)
     p = np.array(y_stuetz, dtype=np.float64)
-    n = len(x)
+    n = x.size
 
     for k in range(1, n):
         p[k:n] = (p[k:n] - p[k - 1:n - 1]) / (x[k:n] - x[0:n - k])
